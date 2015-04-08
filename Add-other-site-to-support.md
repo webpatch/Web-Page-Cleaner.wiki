@@ -11,10 +11,6 @@
             ".deleteTags2"
         ],
         "css":"body{backgroud-color:#fff;}"
-    },
-    {
-        "site":"http://hikiny.com/*",
-        "hold":".post"
     }
 ]
 ```
