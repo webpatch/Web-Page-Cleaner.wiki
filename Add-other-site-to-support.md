@@ -20,9 +20,9 @@
 |params|type|description|
 |---|---|---|
 |`site`|string|which site do you want to apply rules, you can use RegEx (start with `^`) or Wildcards (`*`)|
-|`holdTag`|string|The article's container tag selector|
-|`removeTags`|string array|The container's tag selectors that need to be removed|
-|`css`|multi-line string|custom css text <br><b>Warning: Don't delete `/* */`<b>|
+|`holdTag`|string|The article's container tag selector (optional)|
+|`removeTags`|string array|The container's tag selectors that need to be removed (optional)|
+|`css`|string|custom css text ,single line (optional)|
 
 > All tag selector based on jQuery
 
@@ -45,6 +45,6 @@
     }
 ]
 ```
-Save.Disable and then enable the extension.
+Save. Disable and then enable the extension.
 
 
