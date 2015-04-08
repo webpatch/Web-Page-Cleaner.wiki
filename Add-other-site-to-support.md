@@ -1,5 +1,6 @@
 #Edit custom rules file
-
+![edit_rules](https://raw.githubusercontent.com/webpatch/Web-Page-Cleaner/master/screenshot/e_edit_rules.png)  
+choose “Edit custom rules file”, open the rules file.
 ## Example
 ```
 [
