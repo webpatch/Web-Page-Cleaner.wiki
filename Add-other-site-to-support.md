@@ -46,6 +46,6 @@ choose “Edit custom rules file”, open the rules file.
     }
 ]
 ```
-Save. Disable and then enable the extension.
+Save. Disable and then enable the extension again.
 
 
